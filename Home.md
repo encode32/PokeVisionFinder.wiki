@@ -21,6 +21,10 @@ python pokevisionfinder.py {1st argument} {2nd argument} {3rd argument} {4th arg
 
 EX: python PokeVisionFinder.py golem,charizard,seadra 1 3 1
 
+Alternatively you may double click on the PokeVisionFinder.py file to launch. Here you will be prompted with a cmd dialog box where you may enter the pokemon/pokemons you wish to look for. 
+
+For example "blastoise,charizard,dragonite,gengar"  with no spaces or quotations  
+
 x6. If Python is not recognized then set your environmental variables - https://www.youtube.com/watch?v=DUrnjwTFiwE
 
 x7. If you would like a Run.bat create a .bat and put this in it - http://hastebin.com/ejutufuwug.tex
