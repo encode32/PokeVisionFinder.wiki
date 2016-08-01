@@ -13,13 +13,11 @@ python pokevisionfinder.py {1st argument} {2nd argument} {3rd argument} {4th arg
 
 1st argument: pokemons EX: charmander,charizard,squirtle,vaporeon
 
-2nd argument: 0-Run once  
-``              ``1-Run Infinite
+2nd argument: 0-Run once  1-Run Infinite
 
 3rd argument: zoomFactor, increase search range, 1 is like 13.85Km diagonal
 
-4th argument 0-Not Logging pokemons   
-             1-Logging pokemons (pokemons.log file)
+4th argument 0-Not Logging pokemons   1-Logging pokemons (pokemons.log file)
 
 EX: python PokeVisionFinder.py golem,charizard,seadra 1 3 0
 
