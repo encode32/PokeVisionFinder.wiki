@@ -14,7 +14,7 @@ python pokevisionfinder.py {1st argument} {2nd argument} {3rd argument} {4th arg
 1st argument: pokemons EX: charmander,charizard,squirtle,vaporeon
 
 2nd argument: 0-Run once  
-              1-Run Infinite
+``              ``1-Run Infinite
 
 3rd argument: zoomFactor, increase search range, 1 is like 13.85Km diagonal
 
