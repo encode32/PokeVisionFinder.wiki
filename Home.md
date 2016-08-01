@@ -19,7 +19,7 @@ python pokevisionfinder.py {1st argument} {2nd argument} {3rd argument} {4th arg
 
 4th argument 0-Not Logging pokemons   1-Logging pokemons (pokemons.log file)
 
-EX: python PokeVisionFinder.py golem,charizard,seadra 1 3 0
+EX: python PokeVisionFinder.py golem,charizard,seadra 1 3 1
 
 x6. If Python is not recognized then set your environmental variables - https://www.youtube.com/watch?v=DUrnjwTFiwE
 
