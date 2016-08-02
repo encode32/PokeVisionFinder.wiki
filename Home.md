@@ -19,6 +19,8 @@ to something like PokeVisionFinder.exe **charmander,pikachu** 1 0 1
 
 
 
+
+-------------------------------------------------------------------
 1. Download Pokesniper2 v1.8 - http://goo.gl/uC7i2Q
 2. Download PokeVisionFinder - https://github.com/encode32/PokeVisionFinder/releases/download/v0.1.1/Release.zip
 3. Extract PokeVisionFinder - http://prntscr.com/c0ixol
