@@ -11,7 +11,9 @@ For now here is a short list of how to setup PokeVisionFinder.
 7. Edit user.xml in Pokesniper2 - http://prntscr.com/c04qtm
 8. Open RunPVF.bat for editing - http://prntscr.com/c0jqvj
 9. Edit PokeVisionFinder.exe **charizard,snorlax,venusaur,blastoise,dragonite** 1 0 1
-   EX:  PokeVisionFinder.exe **charmander,pikachu** 1 0 1
+
+
+EX:  PokeVisionFinder.exe **charmander,pikachu** 1 0 1
 9. Run RunPVF.bat
 
 
