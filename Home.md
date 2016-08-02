@@ -11,3 +11,4 @@ For now here is a short list of how to setup PokeVisionFinder.
 7. Edit user.xml in Pokesniper2 - http://prntscr.com/c04qtm
 8. Edit Catch.txt - http://prnt.sc/c0iylq
 9. Run PokeVisionFinder.exe - http://prntscr.com/c0j0w2
+10. Type catch.txt - http://prntscr.com/c0jdn8
