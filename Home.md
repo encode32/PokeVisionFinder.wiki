@@ -28,5 +28,6 @@ How to setup PVF for those wanting to use the source code or for those with 32-b
 10. Set environmental variables for Python 2.7.x - https://www.youtube.com/watch?v=DUrnjwTFiwE
 11. Install pip if needed - https://pip.pypa.io/en/stable/installing/
 11. Or upgrade pip if needed - https://pip.pypa.io/en/stable/installing/#upgrading-pip
-12. Install pip requests - http://docs.python-requests.org/en/master/user/install/
+12. Open a cmd in administrator mode - http://prntscr.com/c0zlr5
+13. Type in **python -m pip install requests** - http://prntscr.com/c0zm8n
 13. Run RunPVFcatchfile.bat - http://prntscr.com/c0zimi
