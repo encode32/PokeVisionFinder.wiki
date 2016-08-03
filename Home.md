@@ -26,7 +26,8 @@ How to setup PVF for those wanting to use the source code
 7. Edit user.xml in Pokesniper2 - http://prntscr.com/c04qtm
 8. Edit Catch.txt - http://prntscr.com/c0zfc6
 9. Download Python 2.7.x - https://www.python.org/downloads/release/python-2712/
-10. Set environmental variables for Python 2.7.x - https://www.youtube.com/watch?v=DUrnjwTFiwE
+10. Set environmental variables for Python 2.7.x -  
+ https://www.youtube.com/watch?v=DUrnjwTFiwE
 11. Install pip if needed - https://pip.pypa.io/en/stable/installing/
 11. Or upgrade pip if needed - https://pip.pypa.io/en/stable/installing/#upgrading-pip
 12. Open a cmd in administrator mode - http://prntscr.com/c0zlr5
