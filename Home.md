@@ -2,7 +2,19 @@
 The wiki is currently being made!
 For now here is a short list of how to setup PokeVisionFinder.
 -------------------------------------------------------------------
-> Use v1.3 of PokeVisionFinder as it is more stable c=  https://github.com/encode32/PokeVisionFinder/releases/tag/v0.1.3   
+> **Spoonfeed Version - Updated 8/3/16 10:55 Central**  
+
+1. Download Spoonfeed.rar - https://goo.gl/iW7AKY
+3. Extract Spoonfeed.rar - http://prntscr.com/c15vdz
+6. Open user.xml in the sniper folder - http://prntscr.com/c0j0lz
+7. Edit user.xml in Pokesniper2 - http://prntscr.com/c04qtm
+8. Edit Catch.txt - http://prntscr.com/c15vq5
+9. Run RunPVFcatchfile.bat - http://prntscr.com/c15vyk  
+
+
+-------------------------------------------------------------------
+> **Use v1.3 of PokeVisionFinder as it is more stable  
+https://github.com/encode32/PokeVisionFinder/releases/tag/v0.1.3**   
 
 1. Download Pokesniper2 **_v1.8 or lower_** - http://goo.gl/uC7i2Q
 2. Download latest _**Release.zip**_ - https://github.com/encode32/PokeVisionFinder/releases  
