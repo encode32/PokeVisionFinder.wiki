@@ -2,9 +2,9 @@
 The wiki is currently being made!
 For now here is a short list of how to setup PokeVisionFinder.
 -------------------------------------------------------------------
-1. Download Pokesniper2 **v1.8 or lower** - http://goo.gl/uC7i2Q
-2. Download latest ### Release.zip - https://github.com/encode32/PokeVisionFinder/releases  
-For 32-bit systems use **Release32.zip**
+1. Download Pokesniper2 **_v1.8 or lower_** - http://goo.gl/uC7i2Q
+2. Download latest _**Release.zip**_ - https://github.com/encode32/PokeVisionFinder/releases  
+For 32-bit systems use **_Release32.zip_**
 3. Extract PokeVisionFinder - http://prntscr.com/c0ixol
 4. Open the Sniper folder - http://prntscr.com/c0iy07
 5. Extract the PokeSniper2 files into the sniper folder - http://prntscr.com/c0j083
@@ -18,7 +18,7 @@ For 32-bit systems use **Release32.zip**
 How to setup PVF for those wanting to use the source code
 ----------------------------------------------------------------------------------------------------
 1. Download Pokesniper2 v1.8 - http://goo.gl/uC7i2Q
-2. Download latest **Source code (zip)** - https://github.com/encode32/PokeVisionFinder/releases
+2. Download latest **_Source code (zip)_** - https://github.com/encode32/PokeVisionFinder/releases
 3. Extract PokeVisionFinder - http://prntscr.com/c0zem4
 4. Open the Sniper folder - http://prntscr.com/c0zf40
 5. Extract the PokeSniper2 files into the sniper folder - http://prntscr.com/c0j083
