@@ -11,3 +11,20 @@ For now here is a short list of how to setup PokeVisionFinder.
 7. Edit user.xml in Pokesniper2 - http://prntscr.com/c04qtm
 8. Edit Catch.txt - http://prnt.sc/c0iylq
 10. Run RunPVFcatchfile.bat - http://prntscr.com/c0jnax
+----------------------------------------------------------------------------------------------------
+How to setup PVF for those wanting to use the source code or for those having 86x systems.
+----------------------------------------------------------------------------------------------------
+1. Download Pokesniper2 v1.8 - http://goo.gl/uC7i2Q
+2. Download latest **Source code (zip)** - https://github.com/encode32/PokeVisionFinder/releases
+3. Extract PokeVisionFinder - http://prntscr.com/c0zem4
+4. Open the Sniper folder - http://prntscr.com/c0zf40
+5. Extract the PokeSniper2 files into the sniper folder - http://prntscr.com/c0j083
+6. Open user.xml in the sniper folder - http://prntscr.com/c0j0lz
+7. Edit user.xml in Pokesniper2 - http://prntscr.com/c04qtm
+8. Edit Catch.txt - http://prntscr.com/c0zfc6
+9. Download Python 2.7.x - https://www.python.org/downloads/release/python-2712/
+10. Set environmental variables for Python 2.7.x - https://www.youtube.com/watch?v=DUrnjwTFiwE
+11. Install pip if needed - https://pip.pypa.io/en/stable/installing/
+11. Or upgrade pip if needed - https://pip.pypa.io/en/stable/installing/#upgrading-pip
+12. Install pip requests - http://docs.python-requests.org/en/master/user/install/
+13. Run RunPVFcatchfile.bat - http://prntscr.com/c0zimi
