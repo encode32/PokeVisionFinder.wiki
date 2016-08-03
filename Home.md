@@ -1,6 +1,7 @@
 # Welcome to the PokeVisionFinder wiki!
 The wiki is currently being made!
 For now here is a short list of how to setup PokeVisionFinder.
+New Spoonfeed Edition
 -------------------------------------------------------------------
 > **Spoonfeed Version - Updated 8/3/16 10:55 Central**  
 
@@ -11,7 +12,7 @@ For now here is a short list of how to setup PokeVisionFinder.
 8. Edit Catch.txt - http://prntscr.com/c15vq5
 9. Run RunPVFcatchfile.bat - http://prntscr.com/c15vyk  
 
-
+How to download PVF
 -------------------------------------------------------------------
 > **Use v1.3 of PokeVisionFinder as it is more stable  
 https://github.com/encode32/PokeVisionFinder/releases/tag/v0.1.3**   
