@@ -2,7 +2,8 @@
 The wiki is currently being made!
 For now here is a short list of how to setup PokeVisionFinder.
 -------------------------------------------------------------------
-> Use v1.3 of PokeVisionFinder as it is more stable c=
+> Use v1.3 of PokeVisionFinder as it is more stable c=   
+
 1. Download Pokesniper2 **_v1.8 or lower_** - http://goo.gl/uC7i2Q
 2. Download latest _**Release.zip**_ - https://github.com/encode32/PokeVisionFinder/releases  
 For 32-bit systems use **_Release32.zip_**
