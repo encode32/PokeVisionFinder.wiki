@@ -14,7 +14,7 @@ For now here is a short list of how to setup PokeVisionFinder.
 
 
 ----------------------------------------------------------------------------------------------------
-How to setup PVF for those wanting to use the source code or for those with 32-bit.
+How to setup PVF for those wanting to use the source code
 ----------------------------------------------------------------------------------------------------
 1. Download Pokesniper2 v1.8 - http://goo.gl/uC7i2Q
 2. Download latest **Source code (zip)** - https://github.com/encode32/PokeVisionFinder/releases
