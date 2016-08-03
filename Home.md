@@ -5,7 +5,8 @@ New Spoonfeed Edition
 -------------------------------------------------------------------
 > **Spoonfeed Version - Updated 8/3/16 12:50 Central**  
 
-1. Download Spoonfeed.rar - https://goo.gl/iW7AKY
+1. Download Spoonfeed.rar - https://goo.gl/iW7AKY  
+Spoonfeed32.rar for 32-bit - https://goo.gl/XjGXXz
 3. Extract Spoonfeed.rar - http://prntscr.com/c15vdz
 6. Open user.xml in the sniper folder - http://prntscr.com/c0j0lz
 7. Edit user.xml in Pokesniper2 - http://prntscr.com/c04qtm
