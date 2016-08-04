@@ -3,7 +3,7 @@ The wiki is currently being made!
 For now here is a short list of how to setup PokeVisionFinder.
 New Spoonfeed Edition
 -------------------------------------------------------------------
-> **Spoonfeed Version - Updated 8/3/16 12:50 Central**  
+> **Spoonfeed Version - Updated 8/4/16 2:00 Central**  
 
 1. Download Spoonfeed.rar - https://goo.gl/iW7AKY  
 Spoonfeed32.rar for 32-bit - https://goo.gl/XjGXXz
